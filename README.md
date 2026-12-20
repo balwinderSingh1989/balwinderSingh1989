@@ -72,15 +72,6 @@ My experience spans native Android and iOS development, Flutter, cross-platform 
 💬 *Passionate about building scalable digital products, growing engineering teams, and applying emerging technologies to solve real-world problems.*
 
 
-Let's Connect
-
-- 📫 How to reach me: 
-
-    - 📫 LinkedIn profile: [Balwinder Singh](https://www.linkedin.com/in/balwinderS/)
-    - 🌀 Twitter:-   [@singhBalwinder_](https://twitter.com/singhBalwinder_)
-    -  Medium - https://balwindersinghrajput.medium.com/
-
-- ⚡ Fun fact:  I love to cook and that could be the reason why i just hate bad ingredients choices in any project i work with. 
 
 
 
