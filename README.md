@@ -1,15 +1,54 @@
 
 <h2>Greetings, All <coders/>! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="15px"></h2>
 
+Hi, I'm Balwinder Singh 👋
 
-Hi, I'm **Balwinder Singh** — a Solutions Expert and Mobile-First Solution Architect with **14+ years** of experience building scalable, reusable digital platforms across mobile, web, and cloud.
+**Mobile Architecture & Engineering Leader | Solution Architecture | AI & Digital Platforms**
 
-My journey started with **C++**, moved through **C#, Java**, and enterprise systems, evolved into **mobile architecture** (Android, iOS, Flutter), and now I'm exploring the frontier of **AI agents** — because staying still was never really an option.
+I’m a technology leader with 15+ years of experience designing, building, and scaling enterprise digital solutions across mobile, web, and cloud platforms.
 
-- 🔭 Currently working as a **Solutions Expert at Al-Futtaim** — designing enterprise-wide solutions that bridge business goals with future-ready technology.
-- 🤖 Currently learning and building with **AI Agents** — exploring how intelligent automation can reshape how we design and deliver solutions.
-- 👯 Always open to collaborating with like-minded engineers on something meaningful, scalable, and worth shipping.
-- 💬 Ask me about **mobile architecture, solution design, Flutter, Android, clean code, or how meditation actually makes you a better engineer** 🧘
+Currently working as a Solutions Expert at Al-Futtaim, I lead engineering teams and drive mobile architecture, technical strategy, platform modernization, and solution delivery across business domains.
+
+My experience spans native Android and iOS development, Flutter, cross-platform technologies, enterprise integrations, and secure, scalable application architectures. More recently, I’ve been exploring and building AI agents and intelligent automation solutions to improve how teams build and deliver software.
+
+What I Do
+
+Engineering Leadership: Leading engineering teams, mentoring developers, and driving technical excellence.
+
+Mobile Architecture: Designing scalable mobile solutions using Android, iOS, Flutter, and cross-platform technologies.
+
+Solution Architecture: Defining architecture standards, reusable components, API integrations, and enterprise solution patterns.
+
+AI & Agentic Systems: Building AI-powered agents and exploring practical applications of generative AI.
+
+Engineering Excellence: Clean Architecture, SOLID principles, CI/CD, automated testing, application security, and performance optimization.
+
+Technology Stack
+
+Mobile: Android, Kotlin, Java, Swift, iOS, Flutter, Dart, Ionic
+
+Architecture: Clean Architecture, MVVM, MVI, SOLID, Modular Architecture, Microservices
+
+Backend & Integration: REST APIs, API-first design, Firebase, Spring Boot
+
+AI: Generative AI, AI Agents, LLM Integration, Retrieval-Augmented Generation (RAG), GitHub Copilot
+
+DevOps & Quality: GitHub Actions, Azure DevOps, CI/CD, Automated Testing, Application Security
+
+Selected Projects
+
+Explore my repositories for examples of:
+
+Android architecture and clean-code implementations
+
+Flutter packages and reusable components
+
+Mobile application development patterns
+
+Networking, location services, and application integrations
+
+Let's Connect
+
 - 📫 How to reach me: 
 
     - 📫 LinkedIn profile: [Balwinder Singh](https://www.linkedin.com/in/balwinderS/)
