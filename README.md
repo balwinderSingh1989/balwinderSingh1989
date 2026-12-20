@@ -1,51 +1,78 @@
 
 <h2>Greetings, All <coders/>! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="15px"></h2>
 
-Hi, I'm Balwinder Singh 👋
 
-**Mobile Architecture & Engineering Leader | Solution Architecture | AI & Digital Platforms**
+# Hi, I'm Balwinder Singh 👋
 
-I’m a technology leader with 15+ years of experience designing, building, and scaling enterprise digital solutions across mobile, web, and cloud platforms.
+### 🚀 Mobile Architecture & Engineering Leader | Solution Architecture | AI & Digital Platforms
 
-Currently working as a Solutions Expert at Al-Futtaim, I lead engineering teams and drive mobile architecture, technical strategy, platform modernization, and solution delivery across business domains.
+Technology leader with **15+ years of experience** designing, building, and scaling enterprise digital solutions across mobile, web, and cloud platforms.
 
-My experience spans native Android and iOS development, Flutter, cross-platform technologies, enterprise integrations, and secure, scalable application architectures. More recently, I’ve been exploring and building AI agents and intelligent automation solutions to improve how teams build and deliver software.
+Currently working as a **Solutions Expert at Al-Futtaim**, leading engineering teams and driving mobile architecture, technical strategy, platform modernization, and solution delivery across business domains.
 
-What I Do
+My experience spans native Android and iOS development, Flutter, cross-platform technologies, enterprise integrations, and secure, scalable application architectures. More recently, I'm building **AI agents and intelligent automation solutions** to improve how teams build and deliver software.
 
-Engineering Leadership: Leading engineering teams, mentoring developers, and driving technical excellence.
+---
 
-Mobile Architecture: Designing scalable mobile solutions using Android, iOS, Flutter, and cross-platform technologies.
+## 💡 What I Do
 
-Solution Architecture: Defining architecture standards, reusable components, API integrations, and enterprise solution patterns.
+- 👥 **Engineering Leadership** – Leading engineering teams, mentoring developers, and driving technical excellence.
+- 📱 **Mobile Architecture** – Designing scalable mobile solutions using Android, iOS, Flutter, and cross-platform technologies.
+- 🏗️ **Solution Architecture** – Defining architecture standards, reusable components, API integrations, and enterprise solution patterns.
+- 🤖 **AI & Agentic Systems** – Building AI-powered agents and exploring practical applications of generative AI.
+- ⚙️ **Engineering Excellence** – Clean Architecture, SOLID principles, CI/CD, automated testing, application security, and performance optimization.
 
-AI & Agentic Systems: Building AI-powered agents and exploring practical applications of generative AI.
+---
 
-Engineering Excellence: Clean Architecture, SOLID principles, CI/CD, automated testing, application security, and performance optimization.
+## 🛠️ Technology Stack
 
-Technology Stack
+**Mobile Development**
 
-Mobile: Android, Kotlin, Java, Swift, iOS, Flutter, Dart, Ionic
+`Android` `Kotlin` `Java` `Swift` `iOS` `Flutter` `Dart` `Ionic`
 
-Architecture: Clean Architecture, MVVM, MVI, SOLID, Modular Architecture, Microservices
+**Architecture & Design**
 
-Backend & Integration: REST APIs, API-first design, Firebase, Spring Boot
+`Clean Architecture` `MVVM` `MVI` `SOLID` `Modular Architecture` `Microservices`
 
-AI: Generative AI, AI Agents, LLM Integration, Retrieval-Augmented Generation (RAG), GitHub Copilot
+**Backend & Integration**
 
-DevOps & Quality: GitHub Actions, Azure DevOps, CI/CD, Automated Testing, Application Security
+`REST APIs` `API-first Design` `Firebase` `Spring Boot`
 
-Selected Projects
+**AI & Automation**
 
-Explore my repositories for examples of:
+`Generative AI` `AI Agents` `LLM Integration` `RAG` `GitHub Copilot`
 
-Android architecture and clean-code implementations
+**DevOps & Quality**
 
-Flutter packages and reusable components
+`GitHub Actions` `Azure DevOps` `CI/CD` `Automated Testing` `Application Security`
 
-Mobile application development patterns
+---
 
-Networking, location services, and application integrations
+## 🚀 Selected Areas of Work
+
+- Android architecture and clean-code implementations
+- Flutter applications and reusable components
+- Enterprise mobile application platforms
+- Networking, location services, and application integrations
+- AI-powered applications and agentic workflows
+
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/balwinders/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/balwinderSingh1989">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
+---
+
+💬 *Passionate about building scalable digital products, growing engineering teams, and applying emerging technologies to solve real-world problems.*
+
 
 Let's Connect
 
