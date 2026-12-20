@@ -1,8 +1,6 @@
 
-<h2>Greetings, All <coders/>! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="15px"></h2>
+<h2> Hi, I'm Balwinder Singh <coders/>! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="15px"></h2>
 
-
-# Hi, I'm Balwinder Singh 👋
 
 ### 🚀 Mobile Architecture & Engineering Leader | Solution Architecture | AI & Digital Platforms
 
